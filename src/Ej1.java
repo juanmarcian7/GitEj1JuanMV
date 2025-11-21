@@ -10,9 +10,8 @@ public class Ej1 {
         for (int i = 0; i <=numero; i++) {
             if(i % 3 == 0)
                 System.out.println(i);
-
         }
-
+        System.out.println("Adios");
 
     }
 }
